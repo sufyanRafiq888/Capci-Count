@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "279189799733",
+    "project_id": "capacicount-2a002",
+    "storage_bucket": "capacicount-2a002.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:279189799733:android:77673bcf81da71ddc4027c",
+        "android_client_info": {
+          "package_name": "com.example.iot_proj"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiNSjOwCSgDmcM-JaGi0ItewdLQApEdM8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
